@@ -142,12 +142,12 @@ pnpm run build
 ## 支持
 
 1. 微信和群聊
- <p align="center" style="display:flex" >
+ <p align="center" style="display:flex; justify-content: flex-start;" >
     <img src="https://github.com/Sjj1024/PakePlus/raw/master/docs/mywx.png" width=300/>
     <img src="https://github.com/Sjj1024/PakePlus/raw/master/docs/wxcode.png" width=300/>
  </p>
 
 2. 如果对你有帮，可以请我喝咖啡.
- <p align="center" >
-    <img src="https://github.com/Sjj1024/PakePlus/raw/master/docs/pay.png" />
+ <p align="center" style="display:flex; justify-content: flex-start;">
+    <img src="https://github.com/Sjj1024/PakePlus/raw/master/docs/pay.png" width=620/>
  </p>
